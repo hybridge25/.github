@@ -22,6 +22,20 @@ Bridge is a social discovery platform connecting foreigners living in Korea with
 
 🌏 **Beyond Language Exchange** — Not just language practice. Build real friendships that last.
 
+## Screenshots
+
+<div align="center">
+  <img src="./images/login.png" width="200" alt="Login Screen" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./images/profile.png" width="200" alt="Profile Screen" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./images/avatar.png" width="200" alt="Avatar Editor" />
+</div>
+
+<div align="center">
+  <sub>Login • Profile • Avatar Customization</sub>
+</div>
+
 ## Coming Soon
 
 We're currently in development. Stay tuned for our launch on the App Store and Google Play.
